@@ -1,0 +1,82 @@
+.tourStrip {
+  background: #1b1c1f;
+  color: white;
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+.tourStrip .wrap,
+.tourActions,
+.tourStart {
+  display: flex;
+  align-items: center;
+}
+.tourStrip .wrap {
+  min-height: 40px;
+  justify-content: space-between;
+  gap: 8px;
+}
+.tourHint {
+  font-weight: 450;
+  color: #e1e1e1;
+}
+.tourActions {
+  gap: 22px;
+}
+.tourActions button {
+  padding: 8px 0;
+}
+.tourStart {
+  color: #ffca26;
+  gap: 6px;
+}
+.tourActions button:hover {
+  text-decoration: underline;
+}
+.tourChoices {
+  margin: 15px 0;
+}
+.tourChoice {
+  display: flex;
+  width: 100%;
+  text-align: left;
+  align-items: center;
+  gap: 18px;
+  border-top: 1px solid var(--line);
+  padding: 14px 10px;
+}
+.tourChoice b {
+  font-size: 1rem;
+}
+.tourChoice small {
+  margin-top: 3px;
+}
+.tourChoice:hover {
+  background: #fff9e7;
+}
+@media (max-width: 570px) {
+  .tourHint {
+    display: none;
+  }
+  .tourActions {
+    gap: 12px;
+  }
+  .tourStrip {
+    font-size: 0.84rem;
+  }
+}
+@media (max-width: 360px) {
+  .tourStart svg {
+    display: none;
+  }
+  .tourActions {
+    gap: 7px;
+  }
+  .tourStrip {
+    font-size: 0.8rem;
+  }
+}
+@media print {
+  .tourStrip {
+    display: none;
+  }
+}

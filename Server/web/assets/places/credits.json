@@ -1,0 +1,50 @@
+[
+  {
+    "key": "palace",
+    "title": "Lakshmi Vilas Palace, Vadodara",
+    "author": "Birsa Murmu",
+    "url": "https://commons.wikimedia.org/wiki/File:Lakshmi_Vilas_Palace%2C_Vadodara.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "key": "unity",
+    "title": "Statue of Unity, Kevadiya, Gujarat",
+    "author": "AAK1969",
+    "url": "https://commons.wikimedia.org/wiki/File:Statue_of_Unity%2C_Kevadiya%2C_Gujarat.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "key": "pavagadh",
+    "title": "Pavagadh",
+    "author": "Arunsbhat",
+    "url": "https://commons.wikimedia.org/wiki/File:Pavagadh.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "key": "sursagar",
+    "title": "Sursagar Lake in Vadodara",
+    "author": "StapelChips",
+    "url": "https://commons.wikimedia.org/wiki/File:Sursagar_Lake_in_Vadodara.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "key": "baug",
+    "title": "Sayaji Baug Health Museum",
+    "author": "Drpadhiyar23",
+    "url": "https://commons.wikimedia.org/wiki/File:Sayaji_Baug_Health_Museum.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "key": "champaner",
+    "title": "Jama masjid in Champaner",
+    "author": "Phso2",
+    "url": "https://commons.wikimedia.org/wiki/File:Jama_masjid_in_Champaner.JPG",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+  }
+]

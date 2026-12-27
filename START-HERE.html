@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start here | RT Taxi Services</title>
+<link rel="icon" href="Public/assets/favicon.svg">
+<style>
+@font-face{font-family:DM;src:url(Public/assets/dmsans.woff2)}
+*{box-sizing:border-box}
+body{margin:0;background:#f7f7f3;color:#151617;font:16px/1.55 DM,"Segoe UI",sans-serif}
+main{width:min(100% - 38px,1010px);margin:auto;padding:34px 0 45px}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header img{width:184px;max-width:50%;height:auto}
+header span,small{font-size:12px;letter-spacing:.1em;font-weight:800;text-transform:uppercase}
+h1{font-size:clamp(34px,5vw,56px);letter-spacing:-.05em;line-height:1.1;margin:36px 0 24px}
+section{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+article{display:flex;flex-direction:column;background:#fff;border:1px solid #dfdfda;border-radius:24px;padding:clamp(21px,3vw,32px)}
+article:first-child{background:#ffca2b;border-color:transparent}
+h2{font-size:29px;line-height:1.15;letter-spacing:-.04em;margin:12px 0}
+p{margin:0 0 14px}
+ol{margin:6px 0 26px;padding-left:21px}
+li+li{margin-top:10px}
+code{font-size:.92em;overflow-wrap:anywhere;white-space:normal}
+a{color:inherit;text-underline-offset:3px}
+.go{display:flex;justify-content:space-between;background:#171815;color:white;padding:15px 21px;border-radius:14px;text-decoration:none;font-weight:700;margin-top:auto;gap:10px}
+.go:hover{background:#383832}
+aside{padding:24px 0;border-bottom:1px solid #dcdcd5}
+aside p:last-child{margin:0}
+footer{padding-top:18px;font-size:14px;color:#58594f}
+footer img{display:block;width:95px}
+@media(max-width:740px){section{grid-template-columns:1fr}header span{font-size:10px}h1{margin-top:24px}}
+</style>
+</head>
+<body>
+<main>
+<header><img src="Public/assets/rt-taxi.webp" alt="RT Taxi Services"><span>Vadodara &nbsp; / &nbsp; Setup guide</span></header>
+<h1>Choose how to open RT Taxi.</h1>
+<section>
+<article>
+<small>01 &nbsp; / &nbsp; Public</small>
+<h2>Show a client around</h2>
+<p>Open the website in Chrome or Edge. No account or installation is required.</p>
+<ol>
+<li>Open <code>Public/index.html</code> and select <b>Take a tour</b>.</li>
+<li>Try a station pickup. Compare fares, accept the trip as a driver, then leave a rider review.</li>
+<li>Reload to reset. Example trips stay in this tab and never reach a driver. Maps need internet access.</li>
+</ol>
+<a class="go" href="Public/index.html">Open client preview <span>→</span></a>
+</article>
+<article>
+<small>02 &nbsp; / &nbsp; Server</small>
+<h2>Run the full application</h2>
+<p>Use the connected website, backend and SQLite database on your computer.</p>
+<ol>
+<li>Install <a href="https://nodejs.org/en/download" target="_blank" rel="noopener">Node.js 24 LTS</a> or newer. The project is already built.</li>
+<li>On Windows, double-click <code>Server/Start-RT-Taxi.cmd</code>. Or run <code>node run.cjs</code> inside the Server folder.</li>
+<li>Keep the terminal open. Once the server starts, open the link below and create an account.</li>
+</ol>
+<a class="go" href="http://localhost:3000" target="_blank" rel="noopener">Open running server <span>↗</span></a>
+</article>
+</section>
+<aside>
+<p><b>Sharing with a client?</b> Send only the Public folder as a ZIP. Ask them to extract everything before opening <code>index.html</code>.</p>
+<p><b>Managing rides?</b> Follow <a href="Server/README.md">Server/README.md</a> to give your account operator access, approve drivers and check the launch steps. Keep <code>Server/Database/data</code> private.</p>
+</aside>
+<footer><span>RT Taxi Services &nbsp; · &nbsp; Vadodara, Gujarat</span><a href="https://github.com/shahrishabh1513-jsk/RT-Taxi-Services"><img src="Public/assets/rishabh.webp" alt="Rishabh Shah on GitHub"></a></footer>
+</main>
+</body>
+</html>

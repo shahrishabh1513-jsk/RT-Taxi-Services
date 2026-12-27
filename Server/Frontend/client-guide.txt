@@ -1,0 +1,28 @@
+RT TAXI SERVICES   |   Vadodara
+Client walkthrough
+
+Extract the entire ZIP first. Open index.html in Chrome or Edge.
+Keep the assets folder, main.css and main.js beside index.html.
+No installation, account or password is required.
+
+Try a complete trip
+
+1. Click Take a tour and choose Try a station pickup.
+2. Compare the airport fares. Choose a vehicle, select cash or UPI
+   and click Try to add your example trip.
+3. Select Continue as driver, then Accept ride and I’ve arrived.
+4. Enter the example PIN displayed on the screen. Start and finish the trip.
+5. Select Review a completed ride as the rider and leave a rating.
+
+More to explore
+
+- Open Locations to see nearby destinations, including the Statue of Unity
+  and Pavagadh. Select a destination to plan a ride.
+- Under Take a tour, open Operations to try driver approval, assignment
+  and support replies. The admin and driver screens use example records.
+- Use Take a tour and Reset preview to start over.
+
+Everything you enter stays in this tab until you refresh or close it.
+Please use example details. No requests reach a real driver or payment service.
+Maps and external links need an internet connection. If map tiles are unavailable,
+use the built-in location search to compare fares.
